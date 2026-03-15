@@ -1,0 +1,4 @@
+This is a placeholder CV file.
+
+Please replace this file with your actual PDF CV (e.g. your actual Md_Shahbaz_Imam_CV.pdf)
+Once you upload your real PDF into the /public/ folder, you can update the download link in Hero.tsx to point to it by changing `href="/Md_Shahbaz_Imam_CV.txt"` to `href="/Md_Shahbaz_Imam_CV.pdf"`
